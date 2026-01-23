@@ -13,7 +13,7 @@ const Search = () => {
   };
   const handleSubmit = () => {
     dispatch(fetchWeatherData(city));
-  
+   console.log(handleSubmit);
   };
   return (
     <div className="flex flex-col items-center gap-4">
