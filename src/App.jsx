@@ -15,7 +15,7 @@
       <div className=" bg-teal-500 flex flex-col items-center py-5">
         <Search />
         <Current />
-        <h1>fjdgjkfksg</h1>
+        
         <Forecast />
       </div>
     );
