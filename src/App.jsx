@@ -4,15 +4,18 @@
   import Search from "./components/Search";
   import Current from "./components/Current";
   import Forecast from "./components/Forecast";
+  // import Navbar from  "./components/Navbar";
+
   
   const App = () => {
     const city = useSelector((state) => state.city);
     const dispatch = useDispatch();
     useEffect(() => {
-      dispatch(fetchWeatherData(city));
+      dispatch(fetchWeatherData(city));   
     }, []);
     return (
       <div className=" bg-teal-500 flex flex-col items-center py-5">
+        {/* <Navbar /> */}
         <Search />
         <Current />
         

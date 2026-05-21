@@ -22,15 +22,15 @@ const Search = () => {
         <input
           type="text"
           placeholder="searchbar..."
-          className="border-3 border-slate-950 rounded-2xl w-100 py-2 px-3"
+          className="border-3 border-slate-950 bg-white rounded-2xl w-100 py-2 px-3"
           value={city}
           onChange={handleSearch}
         />
         <button
           onClick={handleSubmit}
-          className="text-black border-3 cursor-pointer  bg-gray-300 px-12 py-2 rounded-2xl"
+          className="text-black border-3 text-xl cursor-pointer hover:bg-emerald-600 active:scale-95 bg-emerald-400 px-12 py-2 rounded-2xl"
         >
-          Search
+          Click
         </button>
       </div>
     </div>
